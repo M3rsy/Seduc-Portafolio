@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-slate-800 bg-white;
+  }
+}
+
+@layer utilities {
+  .section-label {
+    @apply inline-block px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest;
+  }
+}
